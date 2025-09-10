@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <style>
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+    }
+    body{
+        background: red;
+        background-image: url("bg3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+    .container{
+        background: purple;
+        text-align: center;
+        justify-content: center;
+        width: 400px;
+        height: 400px;
+        align-items: center;
+        margin-left: 30%;
+        margin-top: 5%;
+        border-radius: 10px;
+padding: 20px 40px;
+    }
+ 
+    
+    .input-box{
+        position: relative;
+    }
+    .container h1{
+        padding-top: 20px;
+        color: #fff;
+        font-size: 50px;
+        text-shadow: 2px 4px 5px rgb(236, 249, 51);
+    }
+  .input-box input{
+     
+        height: 100%;
+        width: 80%;
+        background: transparent;
+        margin: 20px 0px;
+        border: none;
+        outline: none;
+        border-radius: 40px;
+        border: 2px solid #fff;
+        padding: 20px 20px 10px 20px;
+        color: #fff;
+        font-size: 16px;
+
+    }
+    .input-box input::placeholder{
+        color: #fff;
+        font-size: 16px;
+    }
+    .forget-password a{
+        color: #fff;
+        margin-left: 200px;
+        text-decoration: none;
+    }
+    .forget-password a:hover{
+        text-decoration: underline;
+    }
+  .input-box i{
+    color: #fff;
+    font-size: 20px;
+    position: absolute;
+    right: 50px;
+    top: 35px;
+  }
+  .btn button{
+    width: 80%;
+    height: 35px;
+    color: black;
+    border-radius: 50px;
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  .btn button:hover{
+    cursor: pointer;
+    background: rgb(13, 233, 13);
+    color: #fff;
+  }
+  .register-login{
+    color: #fff;
+    margin-top: 20px;
+  }
+  .register-login a{
+    color: #fff;
+    text-decoration: none;
+  }
+  .register-login a:hover{
+    text-decoration: underline;
+  }
+  </style>
+</head>
+<body>
+    <div class="container">
+        <form action="login.jsp">
+        <h1>Login</h1>
+        <div class="input-box">
+            <input  type="text" placeholder="Username" required>
+            <i class='bx bxs-user'></i>
+        </div>
+        <div class="input-box">
+            <input type="password" placeholder="Password" required>
+            <i class='bx bxs-lock-alt' ></i>
+        </div>
+        <div class="forget-password"><a href="#">Forget Password</a></div>
+        <div class="btn">
+            <button type="submit">Login</button>
+        </div>
+        <div class="register-login">
+            Don't have an account? <a href="Register.html">Register</a>
+        </div>
+        
+    </form>
+    </div>
+</body>
+</html>

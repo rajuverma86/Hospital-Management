@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Register.css">
+</head>
+<body>
+      <div class="container">
+        <h1>New Patient Registration</h1>
+        <h6>Please fill in the form below</h6>
+        <form>
+<div class="name">
+    <h4>Patient Name</h4>
+    <input type="text" name="first" placeholder="First Name" required>
+    
+    <input type="text" name="last" placeholder="Last Name" required>
+  
+    <h5>Gender</h5>
+   <select aria-placeholder="Please Select">
+    <option>Please Select</option>                    
+    <option>Male</option>
+    <option>Female</option>
+</select>   
+
+</div>
+<div class="dob">
+    <h4>Date Of Birth</h4>
+    <br/>
+    <input type="date" placeholder="" name="dob">
+   
+</div>
+<div class="mob">
+    <h4>Mobile Number</h4>
+    <input type="number" maxlength="10">
+</div>
+<div class="password">
+<h3>Password</h3>
+<input type="password" name="password" >
+
+</div>
+<div class="confirm-password">
+
+    <h3>Confirm Password</h3>
+<input type="confirm-password" name="confirm-password" >
+
+</div>
+<button type="submit" class="btn">Submit</button>
+<div class="login">
+    <span>Already registered? </span>
+<a href="Login.html">Login</a>
+</div>
+    
+        </form>
+      </div>                                                                                                      
+</body>
+</html>
